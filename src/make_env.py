@@ -1,3 +1,9 @@
+# ==========================================
+# Author: Mohadeseh Alikhani
+# Project: CityLearn RL Energy Management
+# Year: 2026
+# ==========================================
+
 from citylearn.citylearn import CityLearnEnv
 from citylearn.data import DataSet
 
