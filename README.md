@@ -129,3 +129,17 @@ To replicate the results, run the Jupyter notebooks in the `notebooks/` director
 * **Reward Sparsity Mitigation:** Designing a multi-objective reward function successfully guided agents to proactively charge and discharge batteries during optimal hours, mitigating early training plateaus.
 * **Algorithmic Convergence:** SAC demonstrated smoother early-stage convergence. However, PPO combined with vector normalization and targeted scaling (`scale_factor`) showed greater policy stability in later epochs.
 * **Robustness in No-PV Scenario:** When solar generation was disabled (`NP`), both DRL agents successfully adapted load-shifting behaviors to manage peak shaving, outperforming the static RBC.
+
+## Citation
+
+If you use this repository or find our work helpful for your research, please cite it as follows:
+
+```bibtex
+@misc{citylearn_rl_project2026,
+  author        = {Alikhani, Mohadeseh},
+  title        = {Smart Urban Energy Management using Deep Reinforcement Learning in CityLearn},
+  year         = {2026},
+  publisher    = {GitHub},
+  journal      = {GitHub Repository},
+  howpublished = {\url{[https://github.com/Mohadeseh-Alikhani/citylearn_rl_project](https://github.com/Mohadeseh-Alikhani/citylearn_rl_project)}}
+}
