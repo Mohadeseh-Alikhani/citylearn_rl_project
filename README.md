@@ -132,7 +132,7 @@ To replicate the results, run the Jupyter notebooks in the `notebooks/` director
 
 ## Citation
 
-If you use this repository or find our work helpful for your research, please cite it as follows:
+If you use this repository or find my work helpful for your research, please cite it as follows:
 
 ```bibtex
 @misc{citylearn_rl_project2026,
