@@ -1,6 +1,6 @@
 # ==========================================
 # Author: Mohadeseh Alikhani
-# Project: CityLearn RL Energy Management
+# Project: Smart Urban Energy Management using Deep Reinforcement Learning in CityLearn
 # Year: 2026
 # ==========================================
 
