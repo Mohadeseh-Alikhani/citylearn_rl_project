@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python Cache
+**/__pycache__/
+*.pyc
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ML logs and training history
+notebooks/ppo_logs/
+notebooks/sac_logs/
+
+# Model Checkpoints (Ignoring heavy model weights)
+# This keeps the repository light while allowing the metrics/ folder to be uploaded
+notebooks/results/ppo/*.zip
+notebooks/results/sac/*.zip
+notebooks/results/ppo/*.pkl
+notebooks/results/sac/*.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
